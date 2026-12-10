@@ -1,0 +1,18 @@
+# Compiled binaries & build artifacts
+build/
+*.o
+*.out
+AsteroidShooter
+Dash
+FlappyBird
+Minesweeper
+Pong
+Racer
+Snake
+Sudoku
+Tetris
+
+# macOS / Editor files
+.DS_Store
+*.swp
+.vscode/
